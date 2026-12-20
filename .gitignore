@@ -1,0 +1,11 @@
+/data/
+/.cache/
+/.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.csv
+*.tsv
+*.jsonl
+*.safetensors
+*.tmp
